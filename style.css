@@ -1,0 +1,198 @@
+/* تنسيقات أساسية للكل */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9; /* خلفية خفيفة */
+    color: #333;
+    direction: rtl; /* دعم اللغة العربية */
+}
+
+/* حاوية المحتوى الرئيسي */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* تنسيق الرأس (Header) */
+#header {
+    background: #007bff; /* لون أزرق جذاب */
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+#header h1 {
+    margin-bottom: 5px;
+}
+
+#header p {
+    font-size: 1.1em;
+}
+
+/* تنسيق شريط التنقل (Navigation) */
+nav ul {
+    list-style: none;
+    padding: 10px 0 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #d1e7ff;
+}
+
+/* تنسيق الأقسام (Sections) */
+.section {
+    padding: 60px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.section-title {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 30px;
+    font-size: 2em;
+    position: relative;
+}
+
+/* خط تحت العنوان */
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #ffc107; /* لون مميز */
+    margin: 10px auto 0;
+}
+
+/* تنسيق زر الأكشن */
+.btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background: #28a745; /* لون أخضر */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1em;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #218838;
+}
+
+.small-btn {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 8px 15px;
+    font-size: 0.9em;
+}
+
+/* تنسيق قسم المهارات (Skills) */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skill-item {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* تنسيق بطاقات المشاريع (Projects) */
+.project-card {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    color: #007bff;
+    margin-top: 0;
+}
+
+/* تنسيق قائمة التواصل (Contact) */
+.contact-list {
+    list-style: none;
+    text-align: center;
+}
+
+.contact-list li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.contact-list a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.contact-list i {
+    color: #ffc107;
+    margin-left: 10px;
+}
+
+/* تنسيق التذييل (Footer) */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* تنسيق الـ Profile Photo (إذا استخدمتها) */
+.profile-photo {
+    display: block;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    border: 5px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* الاستجابة للهواتف الصغيرة (Media Query) */
+@media (max-width: 600px) {
+    #header h1 {
+        font-size: 1.8em;
+    }
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+    .section {
+        padding: 40px 0;
+    }
+}
